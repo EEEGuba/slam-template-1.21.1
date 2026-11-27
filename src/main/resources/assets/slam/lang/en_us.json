@@ -1,0 +1,13 @@
+{
+  "itemGroup.slam": "Example Mod Tab",
+  "block.slam.example_block": "Example Block",
+  "item.slam.example_item": "Example Item",
+
+  "slam.configuration.title": "SLAM Configs",
+  "slam.configuration.section.slam.common.toml": "SLAM Configs",
+  "slam.configuration.section.slam.common.toml.title": "SLAM Configs",
+  "slam.configuration.items": "Item List",
+  "slam.configuration.logDirtBlock": "Log Dirt Block",
+  "slam.configuration.magicNumberIntroduction": "Magic Number Text",
+  "slam.configuration.magicNumber": "Magic Number"
+}

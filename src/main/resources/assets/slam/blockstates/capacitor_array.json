@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "heat_level=0": {
+      "model": "slam:block/capacitor_array"
+    },
+    "heat_level=1": {
+      "model": "slam:block/capacitor_array_heat_1"
+    },
+    "heat_level=2": {
+      "model": "slam:block/capacitor_array_heat_2"
+    },
+    "heat_level=3": {
+      "model": "slam:block/capacitor_array_heat_3"
+    },
+    "heat_level=4": {
+      "model": "slam:block/capacitor_array_heat_4"
+    },
+    "heat_level=5": {
+      "model": "slam:block/capacitor_array_heat_5"
+    }
+  }
+}
