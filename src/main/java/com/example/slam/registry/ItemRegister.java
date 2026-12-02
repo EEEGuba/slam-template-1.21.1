@@ -2,6 +2,7 @@ package com.example.slam.registry;
 
 import com.example.slam.SLAM;
 import com.example.slam.item.equipment.InertiaBootsItem;
+import com.example.slam.item.weapon.PowerHammerItem;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.ArmorMaterials;
 import net.minecraft.world.item.BlockItem;
@@ -32,6 +33,15 @@ public class ItemRegister {
                                             DataComponentRegister.INERTIA_CHARGE.get(),
                                             0
                                     )
+                    )
+            );
+    public static final DeferredItem<PowerHammerItem> POWER_HAMMER =
+            ITEMS.register(
+                    "power_hammer",
+                    () -> new PowerHammerItem(
+                            new Item.Properties()
+                                    .stacksTo(1)
+                                    .durability(650)
                     )
             );
 }

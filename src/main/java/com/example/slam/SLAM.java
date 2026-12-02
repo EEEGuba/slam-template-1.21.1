@@ -1,13 +1,12 @@
 package com.example.slam;
 
-import com.example.slam.event.InertiaBootsDecayHandler;
-import com.example.slam.event.InertiaBootsFallHandler;
-import com.example.slam.event.InertiaBootsJumpHandler;
-import com.example.slam.event.ModCapabilities;
+import com.example.slam.client.model.InertiaBoots;
+import com.example.slam.event.*;
 import com.example.slam.registry.*;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
+
 
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -34,6 +33,8 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+
+import static com.example.slam.registry.ItemRegister.*;
 
 @Mod(SLAM.MOD_ID)
 public class SLAM {
@@ -103,6 +104,9 @@ public class SLAM {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.accept(EXAMPLE_BLOCK_ITEM);
+            event.accept(INERTIA_BOOTS);
+            event.accept(CAPACITOR_ARRAY);
+            event.accept(POWER_HAMMER);
         }
     }
 
