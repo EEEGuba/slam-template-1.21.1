@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 300,
+  "experience": 3.0,
+  "ingredient": {
+    "item": "slam:destabilised_bedrock_chunk"
+  },
+  "result": {
+    "count": 2,
+    "id": "slam:tungsten_nugget"
+  }
+}

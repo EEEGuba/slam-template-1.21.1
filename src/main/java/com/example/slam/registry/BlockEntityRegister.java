@@ -1,6 +1,8 @@
 package com.example.slam.registry;
 
 import com.example.slam.SLAM;
+import com.example.slam.block.machine.BedrockChiselBlock;
+import com.example.slam.blockentity.machine.BedrockChiselBlockEntity;
 import com.example.slam.blockentity.machine.CapacitorArrayBlockEntity;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -22,6 +24,15 @@ public class BlockEntityRegister {
                     () -> BlockEntityType.Builder.of(
                             CapacitorArrayBlockEntity::new,
                             BlockRegister.CAPACITOR_ARRAY.get()
+                    ).build(null)
+            );
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<BedrockChiselBlockEntity>>
+            BEDROCK_CHISEL =
+            BLOCK_ENTITY_TYPES.register(
+                    "bedrock_chisel",
+                    () -> BlockEntityType.Builder.of(
+                            BedrockChiselBlockEntity::new,
+                            BlockRegister.BEDROCK_CHISEL.get()
                     ).build(null)
             );
 }

@@ -62,9 +62,8 @@ public class InertiaBootsHud {
         //hud pos
         int width = 104;
         int height = 22;
-
-        int x = graphics.guiWidth() / 2 - width / 2;
-        int y = graphics.guiHeight() - 58;
+        int x = 10; //graphics.guiWidth() / 2 - width / 2;
+        int y = graphics.guiHeight() - 40; //-58
 
 //        //background
 //        graphics.fill(

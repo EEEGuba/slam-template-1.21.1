@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "W": {
+      "tag": "minecraft:logs"
+    }
+  },
+  "pattern": [
+    " W ",
+    "NWN",
+    " W "
+  ],
+  "result": {
+    "count": 1,
+    "id": "slam:hammer_handle"
+  }
+}

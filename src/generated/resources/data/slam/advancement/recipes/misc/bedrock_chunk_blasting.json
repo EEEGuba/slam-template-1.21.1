@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_destabilised_bedrock_chunk": {
+      "conditions": {
+        "items": [
+          {
+            "items": "slam:destabilised_bedrock_chunk"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "slam:bedrock_chunk_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_destabilised_bedrock_chunk"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "slam:bedrock_chunk_blasting"
+    ]
+  }
+}

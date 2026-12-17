@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "blocks",
+  "cookingtime": 300,
+  "experience": 0.0,
+  "ingredient": {
+    "item": "minecraft:chipped_anvil"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:anvil"
+  }
+}

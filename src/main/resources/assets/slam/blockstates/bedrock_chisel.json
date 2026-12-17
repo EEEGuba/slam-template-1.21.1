@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "is_primed=0": {
+      "model": "slam:block/bedrock_chisel"
+    },
+    "is_primed=1": {
+      "model": "slam:block/bedrock_chisel_primed"
+    }
+  }
+}

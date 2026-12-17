@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": {
+      "item": "slam:hammer_handle"
+    },
+    "P": {
+      "item": "minecraft:ender_pearl"
+    },
+    "R": {
+      "item": "slam:rocket"
+    },
+    "T": {
+      "item": "slam:tungsten_ingot"
+    }
+  },
+  "pattern": [
+    "TTR",
+    "PHP",
+    " H "
+  ],
+  "result": {
+    "count": 1,
+    "id": "slam:power_hammer"
+  }
+}

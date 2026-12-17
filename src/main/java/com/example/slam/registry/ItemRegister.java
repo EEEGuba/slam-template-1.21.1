@@ -23,6 +23,21 @@ public class ItemRegister {
                             new Item.Properties()
                     )
             );
+    public static final DeferredItem<BlockItem> BEDROCK_CHISEL =
+            ITEMS.register(
+                    "bedrock_chisel",
+                    () -> new BlockItem(
+                            BlockRegister.BEDROCK_CHISEL.get(),
+                            new Item.Properties()
+                    )
+            );
+    public static final DeferredItem<Item> DESTABILISED_BEDROCK_CHUNK =
+            ITEMS.register(
+                    "destabilised_bedrock_chunk",
+                    () -> new Item(
+                            new Item.Properties()
+                    )
+            );
     public static final DeferredItem<InertiaBootsItem> INERTIA_BOOTS =
             ITEMS.register(
                     "inertia_boots",
@@ -42,6 +57,41 @@ public class ItemRegister {
                             new Item.Properties()
                                     .stacksTo(1)
                                     .durability(650)
+                    )
+            );
+    public static final DeferredItem<Item> CAPACITOR =
+            ITEMS.register(
+                    "capacitor",
+                    () -> new Item(
+                            new Item.Properties()
+                    )
+            );
+    public static final DeferredItem<Item> TUNGSTEN_INGOT =
+            ITEMS.register(
+                    "tungsten_ingot",
+                    () -> new Item(
+                            new Item.Properties()
+                    )
+            );
+    public static final DeferredItem<Item> TUNGSTEN_NUGGET =
+            ITEMS.register(
+                    "tungsten_nugget",
+                    () -> new Item(
+                            new Item.Properties()
+                    )
+            );
+    public static final DeferredItem<Item> HAMMER_HANDLE =
+            ITEMS.register(
+                    "hammer_handle",
+                    () -> new Item(
+                            new Item.Properties()
+                    )
+            );
+    public static final DeferredItem<Item> ROCKET =
+            ITEMS.register(
+                    "rocket",
+                    () -> new Item(
+                            new Item.Properties()
                     )
             );
 }

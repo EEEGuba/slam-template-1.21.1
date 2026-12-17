@@ -26,7 +26,6 @@ public class InertiaBootsJumpHandler {
         if (!(bootsStack.getItem() instanceof InertiaBootsItem boots)) {
             return;
         }
-
         int storedCharge = boots.getCharge(bootsStack);
         //below "1heart of falldmg" stored gets you no boost
         if (storedCharge < InertiaBootsItem.CHARGE_PER_DAMAGE) {

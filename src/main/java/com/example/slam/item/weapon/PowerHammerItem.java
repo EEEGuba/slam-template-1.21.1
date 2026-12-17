@@ -75,7 +75,7 @@ public class PowerHammerItem extends MaceItem {
         if (ticksUsed < MIN_CHARGE_TICKS) {
             return;
         }
-        float charge = Mth.clamp(
+        float charge = Mth.clamp(//0.0 - 1.0
                 ticksUsed / (float) FULL_CHARGE_TICKS,
                 0.0F,
                 1.0F

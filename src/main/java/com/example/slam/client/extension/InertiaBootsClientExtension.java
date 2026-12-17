@@ -73,13 +73,10 @@ public class InertiaBootsClientExtension implements IClientItemExtensions {
                 1.0F
         );
 
-        //radians 0.35 way too slow
-        float maxSpeed = 2.35F;
-
+        //SPEED IS IN RADIANS
+        float maxSpeed = 1.35F;
         float rotationSpeed = maxSpeed * Mth.sqrt(chargeRatio);
-
         float twoPi = (float) (Math.PI * 2.0);
-
         float rotation = (ageInTicks * rotationSpeed) % twoPi;
 
         //TODO later maybe 2 different rots

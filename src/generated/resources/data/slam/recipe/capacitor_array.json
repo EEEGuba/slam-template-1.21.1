@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "slam:capacitor"
+    },
+    "I": {
+      "item": "minecraft:copper_ingot"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "T": {
+      "item": "slam:tungsten_ingot"
+    }
+  },
+  "pattern": [
+    "TTT",
+    "CCC",
+    "IRI"
+  ],
+  "result": {
+    "count": 1,
+    "id": "slam:capacitor_array"
+  }
+}
